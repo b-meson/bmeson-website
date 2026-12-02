@@ -4,9 +4,9 @@ import HeaderLink from './HeaderLink.astro';
 ---
 
 <header>
-	<nav>
+	<nav class="header-bg">
 		<h2><a href="/">{SITE_TITLE}</a></h2>
-		<input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Show navigation links">
+		<input class="menu-toggle" id="menu-toggle" aria-label="Show navigation links">
 		<label class="menu-toggle-label" for="menu-toggle">Menu</label>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
@@ -23,6 +23,13 @@ import HeaderLink from './HeaderLink.astro';
 		padding: 0.5em 1em;
 		background: linear-gradient(var(--foreground)) no-repeat;
 		box-shadow: 0 2px 8px rgba(var(--black), 5%);
+	}
+
+/* Set the background image of the header  */
+	.header-bg{
+		background-image: url("../assets/images/header/header_bg.png");
+		background-repeat: no-repeat;
+		background-size: auto;
 	}
 	h1 {
 		margin: 12px 0 12px 0;
@@ -68,7 +75,6 @@ import HeaderLink from './HeaderLink.astro';
 		text-decoration: none;
 		color: var(--warning-content, #ffff8e);
 	}
-
 
 	.social-links,
 	.social-links a {
