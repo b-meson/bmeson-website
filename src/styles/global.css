@@ -65,17 +65,13 @@ body {
 	font-family: 'Zen Maru Gothic', sans-serif;
 	font-weight: 400;
 	font-style: normal;
-	margin: 0;
-	padding: 0;
+	margin: auto;
+	padding: auto;
 	text-align: left;
 	background-color: var(--background);
-	background-image:
-		linear-gradient(color-mix(in srgb, var(--background) 50%, transparent),
-			color-mix(in srgb, var(--background) 50%, transparent)),
-		url('../assets/images/background.jpg');
+	background-image: url("../assets/images/background.jpg");
 	background-position: center;
-	background-size: cover;
-	background-repeat: no-repeat;
+	background-size: contain;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
 	color: var(--copy);
@@ -83,12 +79,27 @@ body {
 	line-height: 1.7;
 }
 
+main::before {
+	content: "";
+	position: sticky;
+	margin: auto;
+	pointer-events: none;
+	background-color: var(--background);
+/* THIS IS AN IMPORTANT IMAGE THAT SHOWS APPLIES THE TEXTURE TO THE BOXED CONTENT ON THE HOMEPAGE */
+	background: linear-gradient(var(--primary), #191c34, 0.1),url("./assets/images/background.jpg");
+	background-size: cover;
+	background-position: center;
+	z-index: 1;
+	background-size: cover;
+}
+
+
 main {
 	width: 100%;
 	max-width: calc(100% - 2em);
 	margin: 0 auto;
 	padding: 3em 1em;
-	background: linear-gradient(var(--primary));
+	background-position: center;
 }
 
 main.p {
@@ -266,7 +277,7 @@ ul li {
 
 .prose {
 	width: 720px;
-	max-width: calc(100% - 2em);
+	max-width: calc(100% - em);
 	margin: auto;
 	padding: 1em;
 	color: rgb(var(--copy));
@@ -305,4 +316,12 @@ a:hover {
 /* selected link */
 a:active {
 	color: var(--warning-content);
+}
+
+/* Set the background image of the header  */
+.header-bg{
+	background-image: url("../assets/images/header/header_bg.png");
+	background-repeat: no-repeat;
+	background-size: auto;
+	z-index: 99;
 }
