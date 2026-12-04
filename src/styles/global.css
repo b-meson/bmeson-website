@@ -8,7 +8,6 @@
 
 	--primary: #8e9aff;
 	--primary-content: #000f8e;
-	--foreground: #000a5b;
 	--primary-light: #0014c1;
 
 	--secondary: #8e2c00;
@@ -297,6 +296,7 @@ ul li {
 	text-align: left;
 	background: rgba(17, 18, 34, 0.9);
 	border-radius: 8px;
+	opacity: 1.0;
 }
 
 a {
@@ -324,4 +324,14 @@ a:active {
 	background-repeat: no-repeat;
 	background-size: auto;
 	z-index: 99;
+}
+
+.blog-entries-container {
+	background: var(--background);
+	border-radius: 8px;
+}
+
+.interests-entries-container {
+	background: var(--foreground);
+	border-radius: 8px;
 }

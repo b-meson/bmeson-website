@@ -6,18 +6,19 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 import { Image } from "astro:assets";
 import berlinImage from "../assets/images/berlin_raw.jpg";
 import backgroundImage from "../assets/images/background.jpg";
+
+const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 ---
 
-<!doctype html>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+
 <html lang="en">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead title={title} description={description} />
 	</head>
+
 	<body>
 		<Header />
-
-		<main class="home" style={`--background-image: url("${backgroundImage.src}")`}>
+		<main class="home">
 			<div class="main-content">
 				<div class="img-index">
 					<Image
@@ -71,18 +72,18 @@ import backgroundImage from "../assets/images/background.jpg";
 				max-width: 80rem;
 				margin-inline: auto;
 				padding: clamp(1rem, 4vw, 3rem);
+				background-size: cover;
 			}
 
 			main.home::before {
 				content: "";
 				position: absolute;
 				inset: 0;
-				z-index: -1;
-				background-image: var(--background-image);
-				background-position: center;
-				background-size: cover;
-				opacity: 0.3;
 				pointer-events: none;
+				background-color: var(--background);
+/* THIS IS AN IMPORTANT IMAGE THAT SHOWS APPLIES THE TEXTURE TO THE BOXED CONTENT ON THE HOMEPAGE */
+				background-image: url("../assets/images/background.jpg");
+				opacity: 0.2
 			}
 
 			.main-content {
@@ -136,4 +137,6 @@ import backgroundImage from "../assets/images/background.jpg";
 
 		<Footer />
 	</body>
+
+
 </html>

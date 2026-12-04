@@ -1,13 +1,13 @@
 ---
-import { Image } from 'astro:assets';
-import { getCollection } from 'astro:content';
-import BaseHead from '../../components/BaseHead.astro';
-import Footer from '../../components/Footer.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
-import Header from '../../components/Header.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import BaseHead from "../../components/BaseHead.astro";
+import Footer from "../../components/Footer.astro";
+import FormattedDate from "../../components/FormattedDate.astro";
+import Header from "../../components/Header.astro";
+import { SITE_DESCRIPTION, SITE_TITLE } from "../../consts";
 
-const posts = (await getCollection('interests')).sort(
+const posts = (await getCollection("interests")).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 ---
@@ -28,12 +28,10 @@ const posts = (await getCollection('interests')).sort(
 				margin: 0;
 				padding: 0;
 				color: rgb(var(--copy-light));
-
 			}
 			ul li {
 				width: calc(50% - 1rem);
 				color: rgb(var(--copy-light));
-
 			}
 			ul li * {
 				text-decoration: none;
@@ -46,8 +44,8 @@ const posts = (await getCollection('interests')).sort(
 				margin-bottom: 1rem;
 				text-align: center;
 			}
-			
-						ul li:first-child img {
+
+			ul li:first-child img {
 				width: 100%;
 			}
 			ul li:first-child .title {
@@ -78,7 +76,7 @@ const posts = (await getCollection('interests')).sort(
 			ul a:hover img {
 				box-shadow: var(--box-shadow);
 			}
-				
+
 			@media (max-width: 720px) {
 				ul {
 					gap: 0.5em;
@@ -100,18 +98,23 @@ const posts = (await getCollection('interests')).sort(
 	<body>
 		<Header />
 		<main>
-			<section>
+			<section class="interests-entries-container">
 				<ul>
 					{
 						posts.map((post) => (
 							<li>
 								<a href={`/interests/${post.id}/`}>
 									{post.data.heroImage && (
-										<Image src={post.data.heroImage} alt="" />
+										<Image
+											src={post.data.heroImage}
+											alt=""
+										/>
 									)}
 									<h4 class="title">{post.data.title}</h4>
 									<p class="date">
-										<FormattedDate date={post.data.pubDate} />
+										<FormattedDate
+											date={post.data.pubDate}
+										/>
 									</p>
 								</a>
 							</li>

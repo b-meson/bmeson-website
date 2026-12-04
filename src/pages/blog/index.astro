@@ -95,7 +95,7 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main>
-			<section>
+			<section class="blog-entries-container">
 				<ul>
 					{
 						posts.map((post) => (
