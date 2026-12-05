@@ -443,6 +443,7 @@ a:active {
 	max-width: 65%;
 	justify-content: center;
 	align-items: center;
+	margin-inline: auto;
 }
 
 .interests-entries-container {
@@ -451,6 +452,8 @@ a:active {
 	max-width: 65%;
 	justify-content: center;
 	align-items: center;
+	margin-inline: auto;
+
 }
 
 .site-footer {
