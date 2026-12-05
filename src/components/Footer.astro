@@ -2,7 +2,7 @@
 import { Icon } from "astro-icon/components";
 ---
 
-<footer>
+<footer class="site-footer">
 	<p class="footer-message">🏴 There is no such thing as intellectual property. 🏴</p>
 	<div class="social-links">
 		<a
@@ -24,57 +24,3 @@ import { Icon } from "astro-icon/components";
 	</div>
 </footer>
 
-<style>
-	footer {
-		box-sizing: border-box;
-		margin-top: auto;
-		padding: clamp(1rem, 4vw, 2rem) max(1rem, env(safe-area-inset-right)) clamp(2rem, 8vw, 4rem) max(1rem, env(safe-area-inset-left));
-		background: linear-gradient(var(--foreground));
-		color: rgb(var(--gray));
-		text-align: center;
-		font-family: "Zen Maru Gothic", sans-serif;
-		width: 100%;
-		min-height: 60px;
-	}
-	.footer-message {
-		max-width: 100%;
-		margin: 0 auto;
-		font-size: clamp(0.875rem, 2.5vw, 1.125rem);
-		line-height: 1.5;
-		text-wrap: balance;
-	}
-	.social-links {
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		flex-wrap: wrap;
-		gap: clamp(1.5rem, 8vw, 4rem);
-		margin-top: clamp(0.75rem, 3vw, 1rem);
-		font-family: "Zen Maru Gothic", sans-serif;
-	}
-	.social-links a {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		min-width: 44px;
-		min-height: 44px;
-		text-decoration: none;
-		color: rgb(var(--gray));
-		padding: 0.25rem;
-	}
-	.social-links a:hover {
-		color: rgb(var(--gray-dark));
-	}
-
-	.bsk-icon-footer {
-		width: clamp(1.25rem, 5vw, 1.75rem);
-		height: auto;
-		padding-left: 12px;
-	}
-
-	@media (max-width: 360px) {
-		.social-links {
-			gap: 1rem;
-		}
-	}
-</style>
