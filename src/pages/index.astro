@@ -25,10 +25,8 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 						src={berlinImage}
 						alt="a photo of old NSA listening posts in Berlin"
 					/>
-				</div>
-
-				
-				<h1>🧑‍🚀 Welcome</h1>
+	
+				<h1><center>🧑‍🚀 Welcome</center></h1>
 				<br />
 
 				<div class="word-content">
@@ -58,82 +56,11 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 						JavaScript and all things front-end so its nice to use a 
 						static site generator.
 				</p>
+					</div>
 				</div>
-
 			</div>
 		</main>
 
-		<style is:global>
-			main.home {
-				position: relative;
-				isolation: isolate;
-				box-sizing: border-box;
-				width: 100%;
-				max-width: 80rem;
-				margin-inline: auto;
-				padding: clamp(1rem, 4vw, 3rem);
-				background-size: cover;
-			}
-
-			main.home::before {
-				content: "";
-				position: absolute;
-				inset: 0;
-				pointer-events: none;
-				background-color: var(--background);
-/* THIS IS AN IMPORTANT IMAGE THAT SHOWS APPLIES THE TEXTURE TO THE BOXED CONTENT ON THE HOMEPAGE */
-				background-image: url("../assets/images/background.jpg");
-				opacity: 0.2
-			}
-
-			.main-content {
-				width: 100%;
-				max-width: 72rem;
-				margin-inline: auto;
-				text-align: center;
-			}
-
-			.img-index {
-				width: 100%;
-				margin-inline: auto;
-			}
-
-			.img-index img {
-				display: block;
-				width: min(100%, 48rem);
-				max-height: 60vh;
-				margin-inline: auto;
-				object-fit: contain;
-			}
-
-			.main-content h1 {
-				font-size: clamp(2rem, 6vw, 3.052em);
-			}
-
-			.home .word-content {
-				box-sizing: border-box;
-				width: 100%;
-				max-width: 70rem;
-				margin-inline: auto;
-				padding: clamp(1rem, 3vw, 2rem);
-				text-align: left;
-			}
-
-
-			@media (max-width: 720px) {
-				main.home {
-					padding: 1rem;
-				}
-
-				.img-index img {
-					max-height: 45vh;
-				}
-
-				.home .word-content {
-					padding: 1rem;
-				}
-			}
-		</style>
 
 		<Footer />
 	</body>
