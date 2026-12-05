@@ -101,6 +101,15 @@ main {
 	background-position: center;
 }
 
+.main-content {
+	margin: 0 auto;
+	background-position: center;
+	display: flex;
+  	justify-content: center;
+  align-items: center;
+}
+
+
 main.p {
 	margin-bottom: 1em;
 }
@@ -117,7 +126,7 @@ h1 {
 
 h2 {
 	font-family: 'Zen Maru Gothic', sans-serif;
-	font-size: 2.441em;
+	font-size: 2.0em;
 	color: rgb(var(--copy-light));
 }
 
@@ -175,6 +184,13 @@ img {
 	max-width: 100%;
 	height: auto;
 	border-radius: 8px;
+}
+
+.img-index {
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
+	margin-inline: auto;
 }
 
 code {
@@ -359,6 +375,19 @@ ul a:hover img {
 	white-space: nowrap;
 }
 
+.srb-only {
+	border: 0;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;
+	white-space: nowrap;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-inline: auto;
+}
+
+
 .hero-image {
 	max-width: 100%;
 	height: auto;
@@ -498,7 +527,7 @@ a:active {
 }
 
 .social-links a:hover {
-	color: rgb(var(--gray-dark));
+	color: var(--warning-content);
 }
 
 .bsk-icon-footer {
@@ -536,7 +565,7 @@ nav a {
 }
 
 nav a.active {
-	text-decoration: underline;
+	text-decoration: none;
 	font-weight: bolder;
 	border-bottom-color: var(--copy-light);
 }
@@ -557,5 +586,4 @@ nav a:hover {
 	padding-right: 2.5em;
 	display: flex;
 	flex-wrap: wrap;
-	justify-content: flex-end;
 }
