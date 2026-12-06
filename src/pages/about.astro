@@ -9,6 +9,7 @@ import Layout from "../layouts/BlogPost.astro";
 	pubDate={new Date("Oct 11 2026")}
 	heroImage={AboutHeroImage}
 >
+
 	<div slot="hero-image-caption">
 		<em
 			>(Image from MIT Technology Review, <a
@@ -18,6 +19,7 @@ import Layout from "../layouts/BlogPost.astro";
 			>)</em>
 	</div>
 
+	<div class="about-center">
 	<h2 class="text-center">Work & Responsibilities</h2>
 	<div class="word-content">
 		<p>
@@ -86,4 +88,5 @@ import Layout from "../layouts/BlogPost.astro";
 			pdfObject.embed("/docs/martinez_cv_2026_redacted.pdf", "#my-pdf");
 		}
 	</script>
+	</div>
 </Layout>

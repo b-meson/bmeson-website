@@ -81,12 +81,10 @@ body {
 main::before {
 	content: "";
 	position: sticky;
-	margin: auto;
 	pointer-events: none;
 	background-color: var(--background);
 	/* THIS IS AN IMPORTANT IMAGE THAT SHOWS APPLIES THE TEXTURE TO THE BOXED CONTENT ON THE HOMEPAGE */
 	background: linear-gradient(var(--primary), #191c34, 0.1), url("./assets/images/background.jpg");
-	background-size: cover;
 	background-position: center;
 	z-index: 1;
 	background-size: cover;
@@ -94,19 +92,27 @@ main::before {
 
 
 main {
-	width: 100%;
 	max-width: calc(100% - 2em);
-	margin: 0 auto;
 	padding: 3em 1em;
 	background-position: center;
 }
 
-.main-content {
+.main-home{
 	margin: 0 auto;
 	background-position: center;
 	display: flex;
   	justify-content: center;
-  align-items: center;
+  	align-items: center;
+}
+
+.main-content {
+	margin: 0 auto;
+	margin-inline: auto;
+	background-position: center;
+	background-size: cover;
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
 }
 
 
@@ -114,14 +120,19 @@ main.p {
 	margin-bottom: 1em;
 }
 
+.about-center{
+	margin: 0 auto;
+	background-position: center;
+	display: inline;
+	justify-content: center;
+	align-items: center;
+}
+
 h1 {
 	margin: 12px 0 12px 0;
 	font-family: 'Zen Maru Gothic', sans-serif;
 	font-size: 3.052em;
 	color: rgb(var(--copy-light));
-	display: flex;
-	align-items: left;
-	justify-content: left;
 }
 
 h2 {
@@ -140,6 +151,8 @@ h4 {
 	font-family: 'Zen Maru Gothic', sans-serif;
 	font-size: 1.563em;
 	color: rgb(var(--copy-light));
+	margin: 0;
+	padding: 0;
 }
 
 h5 {
@@ -184,6 +197,9 @@ img {
 	max-width: 100%;
 	height: auto;
 	border-radius: 8px;
+	text-align:center;
+	display:block;
+	margin:auto;
 }
 
 .img-index {
@@ -191,6 +207,7 @@ img {
 	height: auto;
 	border-radius: 8px;
 	margin-inline: auto;
+	background-size: cover;
 }
 
 code {
@@ -248,6 +265,7 @@ ul li:first-child {
 }
 ul li:first-child img {
 	width: 100%;
+	margin-top: 20px;
 }
 ul li:first-child .title {
 	font-size: 2.369rem;
@@ -262,9 +280,10 @@ ul li a {
 	color: rgb(var(--copy-light));
 }
 
+
 ul li a:hover h4,
 ul li a:hover .date {
-	color: rgb(var(--accent));
+	color: rgb(var(--warning-content));
 }
 ul a:hover img {
 	box-shadow: var(--box-shadow);
@@ -461,9 +480,6 @@ a:active {
 /* Set the background image of the header  */
 .header-bg {
 	background-image: url("../assets/images/header/header_bg.png");
-	background-repeat: no-repeat;
-	background-size: auto;
-	z-index: 99;
 }
 
 .blog-entries-container {
@@ -537,10 +553,9 @@ a:active {
 }
 
 .site-header {
-	margin: 0;
-	padding: 0.5em 1em;
-	background: linear-gradient(var(--foreground), black) no-repeat;
-	box-shadow: 0 2px 8px rgba(var(--black), 5%);
+	background: linear-gradient(45deg, var(--foreground), black);
+    box-shadow: 0 2px 8px rgba(var(--black), 5%);
+	line-height: 0;
 }
 
 
@@ -558,7 +573,7 @@ nav {
 }
 
 nav a {
-	padding: 1em 0.5em;
+	padding: 0.67em 0.67em;
 	color: var(--copy-light);
 	border-bottom: 4px solid transparent;
 	text-decoration: none;
@@ -575,12 +590,6 @@ nav a:hover {
 	color: var(--warning-content, #ffff8e);
 }
 
-.social-links,
-/*
-.social-links a {
-	display: flex;
-}
-*/
 
 .internal-links {
 	padding-right: 2.5em;
