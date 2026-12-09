@@ -40,21 +40,6 @@
 		0 16px 32px rgba(var(--gray), 33%);
 
 
-	/*
-
-	old colors idk if i'll revert
-	--accent: #2337ff;
-	--accent-dark: #000d8a;
-	--black: 15, 18, 25;
-	--gray: 96, 115, 159;
-	--gray-light: 229, 233, 240;
-	--gray-dark: 34, 41, 57;
-	--gray-gradient: rgba(var(--gray-light), 50%), #fff;
-	--box-shadow:
-		0 2px 6px rgba(var(--gray), 25%), 0 8px 24px rgba(var(--gray), 33%),
-		0 16px 32px rgba(var(--gray), 33%);
-
-		*/
 }
 
 body {
@@ -97,12 +82,12 @@ main {
 	background-position: center;
 }
 
-.main-home{
+.main-home {
 	margin: 0 auto;
 	background-position: center;
 	display: flex;
-  	justify-content: center;
-  	align-items: center;
+	justify-content: center;
+	align-items: center;
 }
 
 .main-content {
@@ -120,7 +105,7 @@ main.p {
 	margin-bottom: 1em;
 }
 
-.about-center{
+.about-center {
 	margin: 0 auto;
 	background-position: center;
 	display: inline;
@@ -130,13 +115,17 @@ main.p {
 
 h1 {
 	margin: 12px 0 12px 0;
-	font-family: 'Zen Maru Gothic', sans-serif;
+	font-family: var(--font-geist-pixel);
+	font-weight: 400;
+	font-style: normal;
 	font-size: 3.052em;
 	color: rgb(var(--copy-light));
 }
 
 h2 {
-	font-family: 'Zen Maru Gothic', sans-serif;
+	font-family: var(--font-geist-pixel);
+	font-weight: 400;
+	font-style: normal;
 	font-size: 2.0em;
 	color: rgb(var(--copy-light));
 }
@@ -197,9 +186,9 @@ img {
 	max-width: 100%;
 	height: auto;
 	border-radius: 8px;
-	text-align:center;
-	display:block;
-	margin:auto;
+	text-align: center;
+	display: block;
+	margin: auto;
 }
 
 .img-index {
@@ -257,24 +246,29 @@ ul li * {
 	color: rgb(var(--copy-light));
 	transition: 0.2s ease;
 }
+
 ul li:first-child {
 	width: 100%;
 	color: rgb(var(--copy-light));
 	margin-bottom: 1rem;
 	text-align: center;
 }
+
 ul li:first-child img {
 	width: 100%;
 	margin-top: 20px;
 }
+
 ul li:first-child .title {
 	font-size: 2.369rem;
 	color: rgb(var(--copy-light));
 }
+
 ul li img {
 	margin-bottom: 0.5rem;
 	border-radius: 12px;
 }
+
 ul li a {
 	display: block;
 	color: rgb(var(--copy-light));
@@ -285,6 +279,7 @@ ul li a:hover h4,
 ul li a:hover .date {
 	color: rgb(var(--warning-content));
 }
+
 ul a:hover img {
 	box-shadow: var(--box-shadow);
 }
@@ -341,13 +336,6 @@ ul a:hover img {
 		outline-offset: 2px;
 	}
 
-	.internal-links {
-		width: 100%;
-		padding-right: 0;
-		flex-direction: column;
-		display: none;
-	}
-
 	.menu-toggle:checked~.internal-links {
 		display: flex;
 	}
@@ -363,13 +351,16 @@ ul a:hover img {
 	ul {
 		gap: 0.5em;
 	}
+
 	ul li {
 		width: 100%;
 		text-align: center;
 	}
+
 	ul li:first-child {
 		margin-bottom: 0;
 	}
+
 	ul li:first-child .title {
 		font-size: 1.563em;
 	}
@@ -554,7 +545,7 @@ a:active {
 
 .site-header {
 	background: linear-gradient(45deg, var(--foreground), black);
-    box-shadow: 0 2px 8px rgba(var(--black), 5%);
+	box-shadow: 0 2px 8px rgba(var(--black), 5%);
 	line-height: 0;
 }
 
@@ -595,4 +586,6 @@ nav a:hover {
 	padding-right: 2.5em;
 	display: flex;
 	flex-wrap: wrap;
+	font-family: var(--font-geist-pixel);
+
 }
