@@ -424,12 +424,17 @@ ul a:hover img {
 }
 
 .prose {
-	width: 85%;
-	max-width: calc(100% - em);
+	width: calc(100% - 3.5rem);
+	max-width: 70rem;
 	margin: auto;
-	padding: 1em;
+	padding: clamp(1rem, 3vw, 2rem);
 	background-color: #111222;
-	color: rgb(var(--copy));
+	font-size: clamp(1.125rem, 2.2vw, 1.625rem);
+	box-sizing: border-box;
+	margin-inline: auto;
+	text-align: left;
+	background: rgba(17, 18, 34, 0.9);
+	opacity: 1.0;
 }
 
 .prose:has(.word-content) {
