@@ -430,7 +430,6 @@ ul a:hover img {
 	padding: 1em;
 	background-color: #111222;
 	color: rgb(var(--copy));
-	text-align: justify;
 }
 
 .prose:has(.word-content) {
